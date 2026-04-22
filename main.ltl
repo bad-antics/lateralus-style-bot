@@ -1,0 +1,15 @@
+// lateralus-style-bot/main.ltl
+//
+// Discord / Matrix bot answering style-guide questions.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("lateralus-style-bot v0.1.0")
+    io::println("Discord / Matrix bot answering style-guide questions.")
+    0
+}
